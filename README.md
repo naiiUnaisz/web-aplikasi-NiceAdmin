@@ -1,3 +1,35 @@
+Judul Project: Hotel Management Dashboard
+📝 Deskripsi Singkat
+
+Project ini merupakan aplikasi Dashboard Admin untuk manajemen data hotel.
+Dibuat menggunakan Laravel dan template NiceAdmin (Bootstrap 5) untuk memberikan tampilan antarmuka yang modern, responsif, dan mudah digunakan.
+
+Dashboard ini dirancang agar admin dapat mengelola berbagai data hotel dengan lebih efisien, seperti informasi hotel, kamar, dan pengguna.
+
+💡 Fitur Utama
+
+Tampilan dashboard interaktif dengan sidebar navigasi
+
+Manajemen data hotel (CRUD)
+
+Template responsive menggunakan NiceAdmin
+
+Sistem layout terstruktur dengan Blade Template Laravel
+
+Navigasi modern dengan search bar dan notifikasi
+
+🧰 Teknologi yang Digunakan
+
+Framework: Laravel
+
+Frontend: Bootstrap 5 (NiceAdmin Template)
+
+Bahasa Pemrograman: PHP, HTML, CSS, JavaScript
+
+Database: MySQL
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
